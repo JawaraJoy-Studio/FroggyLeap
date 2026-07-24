@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Froggy Leap — Privacy Policy</title>
+<meta name="description" content="Privacy Policy for Froggy Leap mobile game by Jawara Joy Studio.">
+<link rel="icon" type="image/png" href="FROGGY LEAP.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Baloo+2:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --teal:#159bab;
+    --teal-dark:#0d6f7c;
+    --leaf:#2e8b3d;
+    --leaf-dark:#1f6b2c;
+    --orange:#f5a623;
+    --orange-dark:#e08e0f;
+    --pink:#ec5fa0;
+    --pink-dark:#c94682;
+    --water:#4fd0d9;
+    --water-light:#bdeff0;
+    --cream:#fbfdf6;
+    --cream-card:#ffffff;
+    --ink:#233a2b;
+    --ink-soft:#4d6b57;
+    --border:#bfe6c9;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    font-family:'Fredoka', sans-serif;
+    background:#f2fbf6;
+    color:var(--ink);
+    line-height:1.65;
+    overflow-x:hidden;
+  }
+  a{color:var(--pink-dark);}
+  a:hover{color:var(--orange-dark);}
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position:relative;
+    background:linear-gradient(180deg, var(--teal) 0%, var(--water) 55%, var(--water-light) 100%);
+    padding:56px 20px 100px;
+    text-align:center;
+    overflow:hidden;
+  }
+  .ripple{
+    position:absolute;
+    border:2px solid rgba(255,255,255,0.35);
+    border-radius:50%;
+  }
+  .r1{width:160px;height:160px;top:-40px;left:-40px;}
+  .r2{width:220px;height:220px;bottom:-80px;right:-60px;}
+  .r3{width:90px;height:90px;top:40px;right:10%;border-color:rgba(255,255,255,0.25);}
+
+  .lily-deco{
+    position:absolute;
+    background:var(--leaf);
+    border-radius:50% 50% 50% 0;
+    opacity:0.55;
+  }
+  .lily1{width:60px;height:60px;top:24px;left:8%;transform:rotate(20deg);}
+  .lily2{width:44px;height:44px;bottom:30px;right:14%;transform:rotate(-30deg);opacity:0.4;}
+
+  .logo-wrap{
+    position:relative;
+    z-index:2;
+  }
+  .logo-wrap img{
+    width:130px;
+    height:130px;
+    border-radius:50%;
+    box-shadow:0 10px 24px rgba(0,0,0,0.25);
+    border:5px solid #ffffff;
+    background:#fff;
+    object-fit:cover;
+  }
+
+  .title-plate{
+    position:relative;
+    z-index:2;
+    display:inline-block;
+    margin-top:22px;
+    padding:16px 36px;
+    background:var(--leaf);
+    border:4px solid var(--orange);
+    border-radius:24px;
+    box-shadow:0 8px 0 var(--leaf-dark), 0 14px 20px rgba(0,0,0,0.2);
+  }
+  .title-plate h1{
+    font-family:'Baloo 2', sans-serif;
+    font-weight:800;
+    font-size:clamp(28px,5vw,42px);
+    margin:0;
+    letter-spacing:1px;
+    color:#eafff0;
+    text-shadow:2px 2px 0 var(--leaf-dark);
+  }
+  .title-plate .sub{
+    font-family:'Baloo 2', sans-serif;
+    font-weight:700;
+    font-size:clamp(15px,2.4vw,19px);
+    color:#ffffff;
+    background:linear-gradient(180deg,var(--pink),var(--pink-dark));
+    display:inline-block;
+    margin-top:8px;
+    padding:4px 18px;
+    border-radius:10px;
+  }
+
+  .hero-foot{
+    position:relative;
+    z-index:2;
+    margin-top:18px;
+    color:var(--teal-dark);
+    font-size:14px;
+    font-weight:500;
+  }
+
+  /* ---------- LAYOUT ---------- */
+  .wrap{
+    max-width:880px;
+    margin:-56px auto 0;
+    padding:0 18px 60px;
+    position:relative;
+    z-index:3;
+  }
+  .card{
+    background:var(--cream-card);
+    border:3px solid var(--border);
+    border-radius:26px;
+    box-shadow:0 12px 30px rgba(21,155,171,0.15);
+    padding:30px clamp(18px,4vw,46px) 40px;
+  }
+
+  .toc{
+    background:#f2fff5;
+    border:2px dashed var(--leaf);
+    border-radius:16px;
+    padding:18px 22px;
+    margin-bottom:32px;
+  }
+  .toc h2{
+    margin:0 0 10px;
+    font-family:'Baloo 2',sans-serif;
+    font-size:17px;
+    color:var(--leaf-dark);
+  }
+  .toc ol{
+    margin:0;
+    padding-left:20px;
+    columns:2;
+    column-gap:24px;
+  }
+  .toc li{margin-bottom:6px;font-size:14.5px;}
+  .toc a{text-decoration:none;color:var(--ink-soft);font-weight:500;}
+  .toc a:hover{color:var(--pink-dark);}
+
+  section{margin-bottom:34px;}
+  section:last-of-type{margin-bottom:0;}
+
+  h2.sec{
+    font-family:'Baloo 2', sans-serif;
+    font-size:clamp(19px,2.6vw,23px);
+    color:var(--leaf-dark);
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin:0 0 14px;
+    scroll-margin-top:16px;
+  }
+  h2.sec .badge{
+    flex:0 0 auto;
+    width:30px;height:30px;
+    border-radius:50%;
+    background:var(--orange);
+    color:#fff;
+    display:flex;align-items:center;justify-content:center;
+    font-size:14px;
+    font-weight:700;
+    box-shadow:0 3px 0 var(--orange-dark);
+  }
+  h3.sub{
+    font-family:'Baloo 2', sans-serif;
+    font-size:16px;
+    color:var(--ink);
+    margin:18px 0 8px;
+  }
+  p, li{
+    color:var(--ink-soft);
+    font-size:15px;
+  }
+  ul{padding-left:22px;}
+  ul li{margin-bottom:6px;}
+
+  .callout{
+    background:#eafaf1;
+    border-left:5px solid var(--teal);
+    border-radius:10px;
+    padding:14px 18px;
+    margin:14px 0;
+    font-size:14.5px;
+    color:#0d6f7c;
+  }
+  .callout.warn{
+    background:#fff3e0;
+    border-left-color:var(--orange);
+    color:#7a4a0e;
+  }
+  .callout strong{color:inherit;}
+
+  table.dsafety{
+    width:100%;
+    border-collapse:collapse;
+    margin:14px 0;
+    font-size:14px;
+  }
+  table.dsafety th, table.dsafety td{
+    border:1px solid var(--border);
+    padding:9px 12px;
+    text-align:left;
+    vertical-align:top;
+  }
+  table.dsafety th{
+    background:var(--water-light);
+    color:var(--teal-dark);
+    font-family:'Baloo 2',sans-serif;
+    font-weight:700;
+  }
+  table.dsafety td{background:#fff;color:var(--ink-soft);}
+
+  hr.divider{
+    border:none;
+    height:4px;
+    background:repeating-linear-gradient(90deg, var(--leaf) 0 10px, transparent 10px 20px);
+    margin:36px 0;
+    opacity:0.5;
+  }
+
+  .back-top{
+    display:inline-block;
+    margin-top:8px;
+    font-size:13px;
+    color:var(--teal-dark);
+    text-decoration:none;
+    font-weight:600;
+  }
+  .back-top:hover{color:var(--pink-dark);}
+
+  /* ---------- FOOTER ---------- */
+  .footer{
+    background:var(--leaf-dark);
+    color:#eafff0;
+    text-align:center;
+    padding:36px 20px 26px;
+    position:relative;
+  }
+  .footer .contact-plate{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    background:var(--orange);
+    color:#3a2a08;
+    font-weight:700;
+    font-family:'Baloo 2',sans-serif;
+    padding:12px 24px;
+    border-radius:14px;
+    text-decoration:none;
+    box-shadow:0 5px 0 var(--orange-dark);
+    font-size:15px;
+    margin-bottom:16px;
+  }
+  .footer .contact-plate:hover{transform:translateY(1px);box-shadow:0 4px 0 var(--orange-dark);}
+  .footer p{color:#bfe6c9;font-size:13px;margin:4px 0;}
+  .footer .studio{
+    font-family:'Baloo 2',sans-serif;
+    font-weight:700;
+    color:#fff;
+    font-size:15px;
+    margin-bottom:2px;
+  }
+  .footer .studio-logo{
+    height:26px;
+    margin-bottom:10px;
+    background:#fff;
+    padding:6px 14px;
+    border-radius:10px;
+  }
+
+  @media (max-width:560px){
+    .toc ol{columns:1;}
+    .wrap{margin-top:-40px;}
+  }
+
+  @media (prefers-color-scheme: dark){
+    body{background:#0e1a13;color:#dff5e6;}
+    .hero{background:linear-gradient(180deg,#0d6f7c 0%, #114a52 55%, #0e1a13 100%);}
+    .card{background:#132a1c;border-color:#2e5c3d;box-shadow:0 12px 30px rgba(0,0,0,0.4);}
+    .toc{background:#16311f;border-color:var(--orange);}
+    .toc a{color:#bfe6c9;}
+    p, li{color:#bfe6c9;}
+    table.dsafety td{background:#16311f;color:#bfe6c9;}
+    table.dsafety th{background:#114a52;color:#ffd98a;}
+    .callout{background:#0f3330;color:#a8ece0;}
+    .callout.warn{background:#3a2c14;color:#ffd9a0;}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="ripple r1"></div>
+  <div class="ripple r2"></div>
+  <div class="ripple r3"></div>
+  <div class="lily-deco lily1"></div>
+  <div class="lily-deco lily2"></div>
+
+  <div class="logo-wrap">
+    <img src="FROGGY LEAP.png" alt="Froggy Leap Logo">
+  </div>
+
+  <div class="title-plate">
+    <h1>FROGGY LEAP</h1>
+    <div class="sub">Privacy Policy</div>
+  </div>
+
+  <div class="hero-foot">Effective Date: July 24, 2026 &nbsp;•&nbsp; Last Updated: July 24, 2026</div>
+</header>
+
+<div class="wrap">
+  <div class="card">
+
+    <div class="toc">
+      <h2>Contents</h2>
+      <ol>
+        <li><a href="#intro">Introduction</a></li>
+        <li><a href="#collect">Information We Collect</a></li>
+        <li><a href="#thirdparty">Third-Party Services (Advertising)</a></li>
+        <li><a href="#datasafety">Data Safety Summary</a></li>
+        <li><a href="#children">Children's Privacy</a></li>
+        <li><a href="#rights">Your Rights (GDPR, CCPA &amp; More)</a></li>
+        <li><a href="#security">Data Security</a></li>
+        <li><a href="#international">International Use</a></li>
+        <li><a href="#retention">Data Retention</a></li>
+        <li><a href="#changes">Changes to This Policy</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+      </ol>
+    </div>
+
+    <section id="intro">
+      <h2 class="sec"><span class="badge">1</span>Introduction</h2>
+      <p>Jawara Joy Studio ("we," "us," or "our") operates the mobile game <strong>Froggy Leap</strong> (the "Game"), available globally on Google Play and other app distribution platforms. This Privacy Policy explains what information is involved when you play the Game, how it is handled, and your rights regarding it.</p>
+      <p>We built Froggy Leap to be a light, family-friendly lily-pad hopping game. <strong>The Game itself does not require an account, does not collect personal information from you, and contains no in-app purchases</strong> — it is supported solely by third-party advertising. Please read below for full details, including information about the advertising service we use.</p>
+    </section>
+
+    <section id="collect">
+      <h2 class="sec"><span class="badge">2</span>Information We Collect</h2>
+      <p>Froggy Leap does <strong>not</strong> ask you to register, sign in, or submit any personal information (such as your name, email address, phone number, or photos) to play. We do not operate any backend server that stores player-identifiable data, and there is no in-game chat, user-generated content upload, or social login.</p>
+      <div class="callout">
+        <strong>In short:</strong> we do not directly collect, store, or sell any personal data from players.
+      </div>
+      <p>Standard, non-identifying technical data (such as game progress and high scores saved locally on your device, or crash logs generated by the operating system) may exist purely on your device and is not transmitted to us. The only outside data flow in the Game comes from the advertising SDK described in the next section.</p>
+    </section>
+
+    <section id="thirdparty">
+      <h2 class="sec"><span class="badge">3</span>Third-Party Services (Advertising)</h2>
+      <p>Froggy Leap is a free game monetized exclusively through in-app advertisements served by <strong>Google AdMob</strong>. We do not use any analytics, crash-reporting, or social SDKs beyond the ad network required to display ads.</p>
+      <p>To deliver and measure ads, Google AdMob and its partner ad networks may automatically collect certain information from your device, including:</p>
+      <ul>
+        <li>Advertising identifiers (e.g., Google Advertising ID / AAID, or Apple's IDFA)</li>
+        <li>IP address and approximate (coarse) location derived from it</li>
+        <li>Device information (device model, operating system version, language, screen size)</li>
+        <li>App usage and interaction data related to ads (impressions, clicks)</li>
+      </ul>
+      <p>This information is collected and processed by Google in accordance with the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use its services</a>. We do not have access to, and do not control, the personal data Google collects through its ad SDK.</p>
+      <h3 class="sub">Opting out of personalized ads</h3>
+      <p>You can limit or opt out of ad personalization at any time:</p>
+      <ul>
+        <li><strong>Android:</strong> Settings → Google → Ads → "Opt out of Ads Personalization" (or "Delete advertising ID" on newer Android versions).</li>
+        <li><strong>iOS:</strong> Settings → Privacy &amp; Security → Tracking → disable "Allow Apps to Request to Track," or Settings → Privacy → Apple Advertising → turn off "Personalized Ads."</li>
+        <li>You may also review Google's own controls at <a href="https://adssettings.google.com" target="_blank" rel="noopener">adssettings.google.com</a>.</li>
+      </ul>
+      <div class="callout warn">
+        If you are located in the European Economic Area, the United Kingdom, or Switzerland, Google's own consent framework applies to ad requests served in your region and may present you with a consent choice before ads are personalized, in line with GDPR/UK GDPR requirements.
+      </div>
+    </section>
+
+    <section id="datasafety">
+      <h2 class="sec"><span class="badge">4</span>Data Safety Summary</h2>
+      <p>Aligned with Google Play's Data Safety disclosure, here is a quick summary of data handling in Froggy Leap:</p>
+      <table class="dsafety">
+        <tr><th>Category</th><th>Collected by us</th><th>Collected by third-party ad SDK</th></tr>
+        <tr><td>Personal info (name, email, etc.)</td><td>No</td><td>No</td></tr>
+        <tr><td>Financial / payment info</td><td>No (no in-app purchases)</td><td>No</td></tr>
+        <tr><td>Location (precise)</td><td>No</td><td>No</td></tr>
+        <tr><td>Location (approximate, via IP)</td><td>No</td><td>Yes, for ad delivery</td></tr>
+        <tr><td>Device / advertising identifiers</td><td>No</td><td>Yes, for ad delivery &amp; measurement</td></tr>
+        <tr><td>App activity (in-game actions)</td><td>No</td><td>No</td></tr>
+        <tr><td>Data sold to third parties</td><td>No</td><td>Not by us; Google's ad ecosystem operates under its own policies</td></tr>
+      </table>
+    </section>
+
+    <section id="children">
+      <h2 class="sec"><span class="badge">5</span>Children's Privacy</h2>
+      <p>Froggy Leap is rated for a general audience and is <strong>not directed primarily at children under 13</strong> (or the equivalent minimum age in your country, e.g. 16 in parts of the EU). We do not knowingly collect personal information from anyone, including children, and the Game contains no chat, no user-generated content sharing, and no purchase mechanism through which a child could disclose personal information.</p>
+      <p>Because the Game is generally rated, ads may be served under Google AdMob's standard settings. If we ever become aware that personal data has been inadvertently collected from a child in violation of applicable law (such as COPPA in the United States), we will take steps to delete it promptly. Parents or guardians with concerns can contact us at <a href="mailto:jawarajoystudio@gmail.com">jawarajoystudio@gmail.com</a>.</p>
+    </section>
+
+    <section id="rights">
+      <h2 class="sec"><span class="badge">6</span>Your Rights (GDPR, CCPA &amp; More)</h2>
+      <p>Because Froggy Leap is distributed globally, we aim to honor privacy rights recognized under major regional frameworks, including the EU/UK General Data Protection Regulation (GDPR), the California Consumer Privacy Act / CPRA, Brazil's LGPD, Canada's PIPEDA, and Australia's Privacy Act. Depending on your location, you may have the right to:</p>
+      <ul>
+        <li>Know what data is processed about you and by whom (see Section 3 for our ad partner's role);</li>
+        <li>Request access to, correction of, or deletion of any personal data held about you;</li>
+        <li>Object to or restrict certain processing, including opting out of personalized advertising (see Section 3);</li>
+        <li>Not be discriminated against for exercising your privacy rights;</li>
+        <li>Lodge a complaint with your local data protection authority.</li>
+      </ul>
+      <p>Since we do not directly collect or store personal data, most requests will concern the advertising identifiers processed by Google. You can exercise device-level controls as described in Section 3, or contact Google directly regarding data it processes. For any question about this policy or our practices, reach out to us at <a href="mailto:jawarajoystudio@gmail.com">jawarajoystudio@gmail.com</a> and we will respond as required by applicable law.</p>
+      <p><strong>California residents:</strong> We do not sell or share personal information as defined by the CCPA/CPRA, and we have not done so in the preceding 12 months.</p>
+    </section>
+
+    <section id="security">
+      <h2 class="sec"><span class="badge">7</span>Data Security</h2>
+      <p>Although we do not collect personal data directly, we still take reasonable measures — including relying on the security standards of the Google Play platform and the AdMob SDK — to help ensure that any technical data processed in connection with the Game is handled safely. No method of electronic transmission or storage is 100% secure, and we cannot guarantee absolute security of data processed by third-party services.</p>
+    </section>
+
+    <section id="international">
+      <h2 class="sec"><span class="badge">8</span>International Use</h2>
+      <p>Froggy Leap is available to players worldwide. If you access the Game from outside Indonesia, be aware that any data processed by our advertising partner (Google) may be transferred to, stored, and processed in the United States or other countries where Google or its partners maintain facilities, under Google's own safeguards (such as EU Standard Contractual Clauses where applicable).</p>
+    </section>
+
+    <section id="retention">
+      <h2 class="sec"><span class="badge">9</span>Data Retention</h2>
+      <p>We do not retain personal data because we do not collect it. Any local game-progress data is stored only on your device and is removed when you uninstall the Game or clear its app data. Data retention for information processed by Google AdMob is governed by Google's own retention practices, as described in the Google Privacy Policy linked in Section 3.</p>
+    </section>
+
+    <section id="changes">
+      <h2 class="sec"><span class="badge">10</span>Changes to This Policy</h2>
+      <p>We may update this Privacy Policy from time to time to reflect changes in the Game, our advertising practices, or applicable law. Material changes will be reflected by updating the "Last Updated" date at the top of this page, and where appropriate, we will provide additional notice (such as an in-app notice or an updated Play Store listing). We encourage you to review this page periodically.</p>
+    </section>
+
+    <hr class="divider">
+
+    <section id="contact">
+      <h2 class="sec"><span class="badge">✉</span>Contact Us</h2>
+      <p>If you have any questions, concerns, or requests regarding this Privacy Policy or how Froggy Leap operates, please reach out:</p>
+      <p><a href="mailto:jawarajoystudio@gmail.com" class="back-top" style="font-size:15px;">📩 jawarajoystudio@gmail.com</a></p>
+    </section>
+
+  </div>
+</div>
+
+<footer class="footer">
+  <img src="Logo-Jawara-Joy-Final.png" alt="Jawara Joy Studio" class="studio-logo"><br>
+  <div class="studio">Jawara Joy Studio</div>
+  <a class="contact-plate" href="mailto:jawarajoystudio@gmail.com">✉ jawarajoystudio@gmail.com</a>
+  <p>Froggy Leap &amp; all related assets © 2026 Jawara Joy Studio. All rights reserved.</p>
+  <p>This Privacy Policy applies to the Froggy Leap mobile game across all supported platforms and regions.</p>
+</footer>
+
+</body>
+</html>
